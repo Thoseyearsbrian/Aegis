@@ -4,8 +4,8 @@
 # - 特征：覆盖需依赖代理访问的高频主流服务域名
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-11-28
-# - 校对时间：2026-11-28
+# - 更新时间：2026-12-02
+# - 校对时间：2026-12-02
 
 # > Massachusetts Institute of Technology（麻省理工学院）
 # - 校对时间：2026-10-08
@@ -11575,6 +11575,11 @@ DOMAIN-SUFFIX,azds.com # AZDS 酒店在线预订与数字化服务域名
 # - 更新时间：2026-11-27
 
 DOMAIN-SUFFIX,localizecdn.com # Localize 网站多语言翻译与本地化服务 CDN 域名
+
+# > Eskimo 相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,eskimo.travel # Eskimo 国际 eSIM 与移动数据漫游服务域名
 
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
