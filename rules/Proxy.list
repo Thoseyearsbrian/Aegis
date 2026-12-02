@@ -8178,6 +8178,11 @@ DOMAIN-SUFFIX,securitylab.amnesty.org # Amnesty Tech Security Lab 官方技术�
 
 DOMAIN-SUFFIX,cc.cdn.civiccomputing.com # Civic Cookie Control 官方 CDN
 
+# > CookiePro（Cookie 同意管理）相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,cookiepro.com # OneTrust Cookie 同意与隐私合规管理服务域名
+
 # > Infogram Platform（Infogram 数据可视化与信息图嵌入平台）
 # - 校对时间：2026-03-28
 
