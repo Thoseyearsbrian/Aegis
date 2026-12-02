@@ -11611,6 +11611,11 @@ DOMAIN-SUFFIX,estk.me # ESTKme eSIM 转接卡与配置管理服务域名
 
 DOMAIN-SUFFIX,verygoodvault.com # VGS 敏感数据保护与支付信息令牌化服务域名
 
+# > Frontify 相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,frontify.com # Frontify 品牌管理、数字资产管理与 CDN 资源分发服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
