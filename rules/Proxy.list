@@ -11581,6 +11581,11 @@ DOMAIN-SUFFIX,localizecdn.com # Localize 网站多语言翻译与本地化服务
 
 DOMAIN-SUFFIX,eskimo.travel # Eskimo 国际 eSIM 与移动数据漫游服务域名
 
+# > MeSIM 相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,mesimgo.com # MeSIM 国际 eSIM 与移动数据漫游服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
