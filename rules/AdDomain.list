@@ -9,6 +9,7 @@
 
 # > 广告相关域名
 
+DOMAIN-SUFFIX,innovid.com # Innovid 广告域名
 DOMAIN-SUFFIX,koddi.com # Koddi 广告域名
 DOMAIN-SUFFIX,jivox.com # Jivox 广告域名
 DOMAIN-SUFFIX,triptease.io # Triptease 广告域名
@@ -31,7 +32,7 @@ DOMAIN-SUFFIX,quantserve.com # Quantcast 广告域名
 DOMAIN-SUFFIX,pixel.byspotify.com # Spotify 广告域名
 DOMAIN-SUFFIX,pixel.ad # Apartena 广告域名
 DOMAIN-SUFFIX,hsadspixel.net # HubSpot 广告域名
-OMAIN-SUFFIX,company-target.com # Demandbase B2B 广告域名
+DOMAIN-SUFFIX,company-target.com # Demandbase B2B 广告域名
 DOMAIN-SUFFIX,idsequoia.ai # Sequoia ID 广告域名
 DOMAIN-SUFFIX,bidswitch.net # BidSwitch 广告域名
 DOMAIN-SUFFIX,admaster.cc # AdMaster 广告域名
