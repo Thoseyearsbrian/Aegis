@@ -11606,6 +11606,11 @@ DOMAIN-SUFFIX,mesimgo.com # MeSIM 国际 eSIM 与移动数据漫游服务域名
 
 DOMAIN-SUFFIX,estk.me # ESTKme eSIM 转接卡与配置管理服务域名
 
+# > Very Good Security（VGS）相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,verygoodvault.com # VGS 敏感数据保护与支付信息令牌化服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
