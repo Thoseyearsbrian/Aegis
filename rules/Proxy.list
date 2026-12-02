@@ -6251,11 +6251,6 @@ DOMAIN-SUFFIX,cdn.tolt.io # Tolt CDN 域名
 
 DOMAIN-SUFFIX,instadoodle.com # Instadoodle 在线绘图／图像生成网站主域
 
-# > Elfsight Domains（Elfsight 插件服务资源域名）
-# - 校对时间：2026-03-28
-
-DOMAIN-SUFFIX,apps.elfsight.com # Elfsight 插件／小部件服务域名
-
 # > FastSpring Domains（FastSpring 支付 / 订阅服务结算子域名）
 # - 校对时间：2026-03-28
 
@@ -6264,13 +6259,15 @@ DOMAIN-SUFFIX,apis.fastspring.com # FastSpring 支付与授权系统 API
 DOMAIN-SUFFIX,revoicer.onfastspring.com # Revoicer via FastSpring 的子域
 
 # > Elfsight Static Asset Service（Elfsight 静态资源托管域名）
-# - 校对时间：2026-03-28
+# - 校对时间：2026-12-02
 
 DOMAIN-SUFFIX,elfsight.com # Elfsight 小部件平台官网主域
+DOMAIN-SUFFIX,apps.elfsight.com # Elfsight 插件／小部件服务域名
 DOMAIN-SUFFIX,static.elfsight.com # Elfsight 插件 / 小部件资源 CDN
 DOMAIN-SUFFIX,storage.elfsight.com # Elfsight 静态资源存储域名
 DOMAIN-SUFFIX,core.service.elfsight.com # Elfsight 核心服务接口
 DOMAIN-SUFFIX,service-reviews-ultimate.elfsight.com # Elfsight 用户评价小部件服务子域
+DOMAIN-SUFFIX,elfsightcdn.com # Elfsight 网站组件内容分发网络（CDN）域名
 
 # > Sift Domains（Sift 反欺诈与风控服务 CDN / 接口域名）
 # - 校对时间：2026-03-28
