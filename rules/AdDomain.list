@@ -9,6 +9,7 @@
 
 # > 广告相关域名
 
+DOMAIN-SUFFIX,koddi.com # Koddi 广告域名
 DOMAIN-SUFFIX,jivox.com # Jivox 广告域名
 DOMAIN-SUFFIX,triptease.io # Triptease 广告域名
 DOMAIN-SUFFIX,sojern.com # Sojern 广告域名
