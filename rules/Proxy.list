@@ -11479,6 +11479,11 @@ DOMAIN-SUFFIX,pencil.evolus.vn # Pencil Project 界面原型设计工具官网�
 DOMAIN-SUFFIX,net.coffee # Net.Coffee IP 检测与网络工具服务域名
 DOMAIN-SUFFIX,ip.net.coffee # IP 查询、网络连通性与代理分流检测域名
 
+# > IPPure（IP 纯净度检测）相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,ippure.com #  IPPure IP 纯净度检测域名
+
 # > Nintendo（任天堂）相关域名
 # - 更新时间：2026-11-11
 
