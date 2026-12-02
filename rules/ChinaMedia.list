@@ -1127,11 +1127,15 @@ DOMAIN-SUFFIX,passport.biligame.com # Bilibili 游戏登录与认证服务域名
 DOMAIN-SUFFIX,chat.bilibili.com # Bilibili 实时聊天服务域名
 DOMAIN-SUFFIX,mountaintoys.cn # Bilibili 视频分发服务域名
 DOMAIN-SUFFIX,passport.bilibili.cn # Bilibili 官方账户登录与身份认证服务域名
+IP-CIDR,43.175.16.84/32 # Bilibili 静态资源分发节点（i1.bilistatic.cn）
+IP-CIDR,43.132.85.192/32 # Bilibili 静态资源分发节点（i1.bilistatic.cn）
+IP-CIDR,59.63.201.72/32 # Bilibili HDSLB 图片静态资源 CDN 节点（i1.hdslb.com）
 IP-CIDR,59.63.201.98/32 # Bilibili HDSLB 图片静态资源 CDN 节点 (i2.hdslb.com)
 IP-CIDR,61.147.236.102/32 # Bilibili 应用服务节点（app.bilibili.com）
 IP-CIDR,61.147.236.103/32 # Bilibili 应用服务节点（app.bilibili.com）
 IP-CIDR,61.147.236.104/32 # Bilibili 应用服务节点（app.bilibili.com）
 IP-CIDR,61.170.65.76/32 # Bilibili 静态资源服务节点（upos-sz-staticcos.bilivideo.com）
+IP-CIDR,71.18.102.228/32 # Bilibili 静态资源分发节点（i2.bilistatic.cn）
 IP-CIDR,112.64.218.119/32 # Bilibili HTTPDNS 域名解析节点（i2.hdslb.com / miniapp.bilibili.com）
 IP-CIDR,114.116.215.110/32 # Bilibili HTTPDNS 域名解析节点（upos-sz-staticcos.bilivideo.com）
 IP-CIDR,114.230.222.139/32 # Bilibili gRPC 服务接口节点（grpc.biliapi.net）
@@ -1157,14 +1161,18 @@ IP-CIDR,117.185.228.108/32 # Bilibili HTTPDNS 域名解析节点（miniapp.bilib
 IP-CIDR,122.9.7.134/32 # Bilibili HTTPDNS 域名解析节点（member.bilibili.com）
 IP-CIDR,122.9.13.79/32 # Bilibili HTTPDNS 域名解析节点（dataflow.biliapi.com）
 IP-CIDR,150.139.228.139/32 # Bilibili 视频分发服务节点（upos-sz-mirrorcos.bilivideo.com）
+IP-CIDR,155.102.209.204/32 # Bilibili 静态资源分发节点（i0.bilistatic.cn）
+IP-CIDR,155.102.209.205/32 # Bilibili 静态资源分发节点（i0.bilistatic.cn）
 IP-CIDR,175.4.62.128/32 # Bilibili 会员购服务节点（mall.bilibili.com）
 IP-CIDR,175.4.62.129/32 # Bilibili 核心服务接口节点（api.bilibili.com）
+IP-CIDR,180.97.198.35/32 # Bilibili HDSLB 图片静态资源 CDN 节点（i2.hdslb.com）
 IP-CIDR,183.131.147.27/32 # Bilibili 应用服务节点（app.bilibili.com）
 IP-CIDR,183.131.147.28/32 # Bilibili 应用服务节点（app.bilibili.com）
 IP-CIDR,183.131.147.29/32 # Bilibili 核心服务接口节点（api.bilibili.com）
 IP-CIDR,183.131.147.30/32 # Bilibili 账户登录与认证服务节点（passport.bilibili.com）
 IP-CIDR,183.131.147.48/32 # Bilibili 应用服务节点（app.bilibili.com）
 IP-CIDR,203.119.238.240/32 # Bilibili HTTPDNS 域名解析节点（i2.hdslb.com）
+IP-CIDR,221.231.92.62/32 # Bilibili 图片内容分发节点（i0.hdslb.com）
 IP-CIDR,223.244.186.111/32 # Bilibili 视频分发服务节点（upos-sz-302ppio.bilivideo.com）
 
 # > Bilibili Analytics Domains（Bilibili 行为分析服务域名，当前采用 ChinaMedia 路由策略）
