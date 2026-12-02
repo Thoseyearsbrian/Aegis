@@ -11626,6 +11626,11 @@ DOMAIN-SUFFIX,verygoodvault.com # VGS 敏感数据保护与支付信息令牌化
 DOMAIN-SUFFIX,frontify.com # Frontify 品牌管理、数字资产管理与 CDN 资源分发服务域名
 DOMAIN-SUFFIX,ffycdn.net # Frontify 数字资产与媒体资源 CDN 域名
 
+# > Cryptography Incident Review Group（CIRG，密码学事件审查小组）相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,cirg.org # 密码学研究成果评估、密码系统安全事件审查及风险披露指导域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
