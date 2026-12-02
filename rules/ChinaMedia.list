@@ -4,11 +4,11 @@
 # - 特征：涵盖常用大陆视频、音乐、电台平台域名
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-11-27
-# - 校对时间：2026-11-27
+# - 更新时间：2026-12-02
+# - 校对时间：2026-12-02
 
 # > Douyin / ByteDance Platform（抖音 / 字节跳动平台相关域名）
-# - 校对时间：2026-11-27
+# - 校对时间：2026-12-02
 
 DOMAIN-SUFFIX,douyin.com # 抖音官方主域名
 DOMAIN-SUFFIX,iesdouyin.com # 抖音核心业务域名
@@ -173,8 +173,10 @@ IP-CIDR,58.216.23.113/32 # 抖音平台聚合通信节点（aggr5-normal-s19.ame
 IP-CIDR,58.216.23.114/32 # 抖音平台聚合通信节点（aggr5-normal-s19.amemv.com）
 IP-CIDR,58.216.23.115/32 # 抖音平台聚合通信节点（aggr5-normal-s19.amemv.com）
 IP-CIDR,58.216.28.21/32 # 抖音视频点播 CDN 节点（v11-wha.douyinvod.com）
+IP-CIDR,58.216.28.39/32 # 抖音媒体资源分发服务节点 IP（sf11-cdn-tos.douyinstatic.com）
 IP-CIDR,58.216.28.145/32 # 抖音视频点播分发服务节点 IP（v11-cold1.douyinvod.com）
 IP-CIDR,58.216.28.146/32 # 抖音视频点播 CDN 节点（v11-wha.douyinvod.com）
+IP-CIDR,58.216.28.164/32 # 抖音媒体资源分发服务节点 IP（sf11-cdn-tos.douyinstatic.com）
 IP-CIDR,58.216.28.176/32 # 抖音视频点播 CDN 节点（v11-wha.douyinvod.com）
 IP-CIDR,58.216.28.180/32 # 抖音视频点播分发服务节点 IP（v11-cold1.douyinvod.com）
 IP-CIDR,58.216.32.47/32 # 抖音内容分发 CDN 节点（lf26-dy-cdn-tos.bytegecko.com）
@@ -775,6 +777,7 @@ IP-CIDR,182.106.195.146/32 # 抖音图片资源 CDN 节点（p5-ex-gddgtc-sign.d
 IP-CIDR,182.242.215.41/32 # 抖音视频点播分发服务节点 IP（v5-se-ws-cold.douyinvod.com）
 IP-CIDR,182.242.215.42/32 # 抖音视频点播分发服务节点 IP（v5-se-ws-cold.douyinvod.com）
 IP-CIDR,182.242.215.43/32 # 抖音视频点播分发服务节点 IP（v5-se-ws-cold.douyinvod.com）
+IP-CIDR,182.242.215.44/32 # 抖音视频点播分发服务节点 IP（v5-se-ws-cold.douyinvod.com）
 IP-CIDR,183.36.7.189/32 # 抖音视频点播 CDN 节点（v95-bj-x.douyinvod.com）
 IP-CIDR,183.36.28.56/32 # 抖音视频点播 CDN 节点（v95-bj-x.douyinvod.com）
 IP-CIDR,183.61.173.121/32 # 抖音直播内容分发节点（lf9-webcast-cdn-tos-ncdn.bytegecko.com）
@@ -920,6 +923,7 @@ IP-CIDR,222.186.177.134/32 # 抖音媒体资源分发服务节点 IP（sf6-cdn-t
 IP-CIDR,222.186.177.137/32 # 抖音媒体资源分发服务节点 IP（sf6-cdn-tos.douyinstatic.com）
 IP-CIDR,222.186.177.145/32 # 抖音平台服务节点（api5-lq.qishui.com）
 IP-CIDR,222.186.186.100/32 # 抖音视频点播 CDN 节点（v5-x.douyinvod.com）
+IP-CIDR,222.187.0.140/32 # 抖音媒体资源分发服务节点 IP（sf11-cdn-tos.douyinstatic.com）
 IP-CIDR,222.188.8.48/32 # 字节跳动对象存储服务节点（lf6-pitaya.bytetos.com）
 IP-CIDR,222.188.8.49/32 # 字节跳动图片资源服务节点（p6-dy-gm-yp-sign.byteimg.com）
 IP-CIDR,222.188.8.51/32 # 字节跳动对象存储服务节点（lf6-pitaya.bytetos.com）
@@ -932,6 +936,7 @@ IP-CIDR,223.111.116.22/32 # 抖音直播内容分发节点（lf85-webcast-cdn-to
 IP-CIDR,223.111.116.23/32 # 抖音直播内容分发节点（lf85-webcast-cdn-tos-ncdn.bytegecko.com）
 IP-CIDR,223.111.116.24/32 # 抖音直播内容分发节点（lf85-webcast-cdn-tos-ncdn.bytegecko.com）
 IP-CIDR,223.111.116.25/32 # 抖音直播内容分发节点（lf85-webcast-cdn-tos-ncdn.bytegecko.com）
+IP-CIDR,223.112.198.41/32 # 抖音视频点播分发服务节点 IP（v13-wha.douyinvod.com）
 IP-CIDR,223.244.13.62/32 # 抖音视频点播分发服务节点 IP（v95-aw-cold.douyinvod.com）
 IP-CIDR,223.244.13.63/32 # 抖音视频点播分发服务节点 IP（v95-aw-cold.douyinvod.com）
 IP-CIDR,223.244.13.64/32 # 抖音视频点播 CDN 节点（v5-se-zjjxtc-coldn.douyinvod.com）
