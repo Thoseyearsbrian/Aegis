@@ -11586,6 +11586,11 @@ DOMAIN-SUFFIX,eskimo.travel # Eskimo 国际 eSIM 与移动数据漫游服务域�
 
 DOMAIN-SUFFIX,mesimgo.com # MeSIM 国际 eSIM 与移动数据漫游服务域名
 
+# > ESTKme 相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,estk.me # ESTKme eSIM 转接卡与配置管理服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
