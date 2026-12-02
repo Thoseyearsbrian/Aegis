@@ -11484,6 +11484,7 @@ DOMAIN-SUFFIX,ip.net.coffee # IP 查询、网络连通性与代理分流检测�
 
 DOMAIN-SUFFIX,ippure.com #  IPPure IP 纯净度检测域名
 DOMAIN-SUFFIX,123169.xyz # IPPure IP 纯净度检测 API 接口域名
+DOMAIN-SUFFIX,999831.xyz # IPPure 相关服务域名
 
 # > Nintendo（任天堂）相关域名
 # - 更新时间：2026-11-11
