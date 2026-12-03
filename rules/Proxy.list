@@ -11636,6 +11636,11 @@ DOMAIN-SUFFIX,cirg.org # 密码学研究成果评估、密码系统安全事件�
 
 DOMAIN-SUFFIX,usablenet.com # UsableNet 网站无障碍辅助及合规检测服务域名
 
+# > Sansec（网络安全与威胁情报服务）相关域名
+# - 更新时间：2026-12-03
+
+DOMAIN-SUFFIX,sansec.io # Sansec 恶意软件检测、供应链攻击研究及威胁情报服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
