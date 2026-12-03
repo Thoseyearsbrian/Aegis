@@ -11672,9 +11672,10 @@ DOMAIN-SUFFIX,textream.net # Textream 开源提词器官方域名
 DOMAIN-SUFFIX,tripadvisor.com # Tripadvisor 全球旅游点评及旅行预订服务域名
 DOMAIN-SUFFIX,tacdn.com # Tripadvisor 静态资源内容分发域名
 
-# > MediaRoom（企业新闻发布与媒体资源管理平台）相关域名
+# > PR Newswire（美通社）相关域名
 # - 更新时间：2026-12-03
 
+DOMAIN-SUFFIX,prnewswire.com # 美通社新闻发布及多媒体资源分发域名
 DOMAIN-SUFFIX,mediaroom.com # 美通社企业新闻发布及媒体资源分发域名
 
 # > Aman（安缦酒店）相关域名
