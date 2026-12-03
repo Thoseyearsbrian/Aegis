@@ -1143,3 +1143,8 @@ DOMAIN-SUFFIX,btttag.com # Blue Triangle 用户行为追踪、网站性能监测
 # - 更新时间：2026-12-03
 
 DOMAIN-SUFFIX,appboycdn.com # Braze 用户行为追踪与营销 SDK 内容分发域名
+
+# > LaunchDarkly（软件功能管理与实验分析平台）相关域名
+# - 更新时间：2026-12-03
+
+DOMAIN-SUFFIX,events.launchdarkly.com # LaunchDarkly 行为分析与遥测域名
