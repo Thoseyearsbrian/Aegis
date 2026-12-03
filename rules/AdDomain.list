@@ -4,11 +4,12 @@
 # - 特征：识别广告投放、广告竞价、广告请求、广告资源分发、广告追踪及明确广告域名等通信特征
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-02
-# - 校对时间：2026-12-02
+# - 更新时间：2026-12-03
+# - 校对时间：2026-12-03
 
 # > 广告相关域名
 
+DOMAIN-SUFFIX,tctm.xyz # CallTrackingMetrics 广告域名
 DOMAIN-SUFFIX,innovid.com # Innovid 广告域名
 DOMAIN-SUFFIX,koddi.com # Koddi 广告域名
 DOMAIN-SUFFIX,jivox.com # Jivox 广告域名
