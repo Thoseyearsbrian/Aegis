@@ -11641,6 +11641,11 @@ DOMAIN-SUFFIX,usablenet.com # UsableNet 网站无障碍辅助及合规检测服�
 
 DOMAIN-SUFFIX,sansec.io # Sansec 恶意软件检测、供应链攻击研究及威胁情报服务域名
 
+# > Zendesk Sunshine Conversations（客户消息通信平台）相关域名
+# - 更新时间：2026-12-03
+
+DOMAIN-SUFFIX,smooch.io # Zendesk 在线客服与跨渠道消息通信服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
