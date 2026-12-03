@@ -5,8 +5,8 @@
 # - 说明：本规则集收录国际主流生成式 AI 平台相关域名；中国大陆 AI 服务域名统一归入 China 规则集维护
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-02
-# - 校对时间：2026-12-02
+# - 更新时间：2026-12-03
+# - 校对时间：2026-12-03
 
 # > OpenAI Platform Infrastructure（OpenAI 平台基础设施域名）
 # - 校对时间：2026-10-16
@@ -771,3 +771,8 @@ DOMAIN-SUFFIX,t3.codes # T3 Code 开源 AI 编程智能体管理平台域名
 # - 更新时间：2026-12-02
 
 DOMAIN-SUFFIX,paradox.ai # Paradox 人工智能招聘服务域名
+
+# > Avature（人工智能招聘与人才管理平台）相关域名
+# - 更新时间：2026-12-03
+
+DOMAIN-SUFFIX,avacdn.net # Avature 招聘平台静态资源内容分发域名
