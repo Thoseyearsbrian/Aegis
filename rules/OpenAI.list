@@ -776,3 +776,8 @@ DOMAIN-SUFFIX,paradox.ai # Paradox 人工智能招聘服务域名
 # - 更新时间：2026-12-03
 
 DOMAIN-SUFFIX,avacdn.net # Avature 招聘平台静态资源内容分发域名
+
+# > Verint IVA Studio（人工智能虚拟助手平台）相关域名
+# - 更新时间：2026-12-03
+
+DOMAIN-SUFFIX,ivastudio.ai # Verint 人工智能虚拟助手与智能客服服务域名
