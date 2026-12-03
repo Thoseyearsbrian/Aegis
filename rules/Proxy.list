@@ -4,8 +4,8 @@
 # - 特征：覆盖需依赖代理访问的高频主流服务域名
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-03
-# - 校对时间：2026-12-03
+# - 更新时间：2026-12-04
+# - 校对时间：2026-12-04
 
 # > Massachusetts Institute of Technology（麻省理工学院）
 # - 校对时间：2026-10-08
@@ -11756,9 +11756,10 @@ DOMAIN-SUFFIX,hyattincentiverewards.com # 凯悦酒店集团奖励计划及住�
 DOMAIN-SUFFIX,kayumanis.com # 香樟华苹酒店域名
 
 # > HOSHINOYA（虹夕诺雅酒店）相关域名
-# - 更新时间：2026-11-25
+# - 更新时间：2026-12-04
 
 DOMAIN-SUFFIX,hoshinoya.com # 虹夕诺雅酒店域名
+DOMAIN-SUFFIX,hoshinoresorts.com # 星野集团（虹夕诺雅母公司）官方域名
 
 # > One&Only（唯逸酒店）相关域名
 # - 更新时间：2026-11-25
