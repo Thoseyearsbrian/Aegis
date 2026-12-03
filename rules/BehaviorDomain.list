@@ -1153,3 +1153,4 @@ DOMAIN-SUFFIX,events.launchdarkly.com # LaunchDarkly 行为分析与遥测域名
 # - 更新时间：2026-12-04
 
 DOMAIN-SUFFIX,analytics-api-s.cloudinary.com # Cloudinary 视频播放器行为分析与遥测域名
+DOMAIN-SUFFIX,video-analytics-api.cloudinary.com # Cloudinary 视频观看行为分析与遥测域名
