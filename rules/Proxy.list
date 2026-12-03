@@ -6158,13 +6158,39 @@ DOMAIN-SUFFIX,cdn.cookiehub.eu # CookieHub 同意管理组件 CDN 域名
 
 DOMAIN-SUFFIX,cookiebot.eu # Cookiebot 欧洲区域隐私同意管理服务域名
 
-# > TrustArc Consent Management Platform（TrustArc 同意管理平台）
+# > TrustArc Consent Management Platform（TrustArc Cookie 同意管理平台）
 # - 校对时间：2026-05-02
 
 DOMAIN-SUFFIX,trustarc.com # 平台主域名
 DOMAIN-SUFFIX,privacy.trustarc.com # 隐私门户域名
 DOMAIN-SUFFIX,truste.com # TrustArc / TRUSTe 隐私认证与同意管理服务主域名
 DOMAIN-SUFFIX,consent.truste.com # TrustArc 同意管理服务域名
+
+# > Cookie-Script Service（Cookie-Script 隐私合规与 Cookie 同意管理服务）
+# - 校对时间：2026-03-28
+
+DOMAIN-SUFFIX,consent.cookie-script.com # Cookie-Script Cookie 同意弹窗与合规校验服务
+DOMAIN-SUFFIX,cookie-script.com # Cookie-Script 官方隐私合规与管理平台
+
+# > Civic Cookie Control Service（Civic Cookie Control 隐私合规与 Cookie 管理服务）
+# - 校对时间：2026-03-28
+
+DOMAIN-SUFFIX,cc.cdn.civiccomputing.com # Civic Cookie Control 官方 CDN
+
+# > CookiePro（Cookie 同意管理）相关域名
+# - 更新时间：2026-12-02
+
+DOMAIN-SUFFIX,cookiepro.com # OneTrust Cookie 同意与隐私合规管理服务域名
+
+# > Iubenda Service（Iubenda 隐私合规与 Cookie 同意管理服务）
+# - 校对时间：2026-03-28
+
+DOMAIN-SUFFIX,cdn.iubenda.com # Iubenda 静态资源 CDN
+
+# > OneTrust（隐私与合规管理平台）相关域名
+# - 更新时间：2026-12-03
+
+DOMAIN-SUFFIX,onetrust.io # OneTrust Cookie 同意与隐私合规管理服务域名
 
 # > Fern Domains（Fern 文档平台资源加载域名）
 # - 校对时间：2026-03-28
@@ -6509,12 +6535,6 @@ DOMAIN-SUFFIX,api.geetest.com # Geetest 验证码服务 API 接口域名
 # - 校对时间：2026-03-28
 
 DOMAIN-SUFFIX,geolocation.onetrust.com # OneTrust 地理位置识别接口
-
-# > Cookie-Script Service（Cookie-Script 隐私合规与 Cookie 同意管理服务）
-# - 校对时间：2026-03-28
-
-DOMAIN-SUFFIX,consent.cookie-script.com # Cookie-Script Cookie 同意弹窗与合规校验服务
-DOMAIN-SUFFIX,cookie-script.com # Cookie-Script 官方隐私合规与管理平台
 
 # > n8n Platform（n8n 开源自动化与工作流编排平台）
 # - 校对时间：2026-03-28
@@ -7256,11 +7276,6 @@ DOMAIN-SUFFIX,media.wizards.com # Wizards of the Coast 官方媒体与静态资�
 
 DOMAIN-SUFFIX,dm.takaratomy.co.jp # Takara Tomy 官方数字营销与活动内容域
 DOMAIN-SUFFIX,dndbeyond.com # D&D Beyond 官方数字内容平台
-
-# > Iubenda Service（Iubenda 隐私合规与 Cookie 同意管理服务）
-# - 校对时间：2026-03-28
-
-DOMAIN-SUFFIX,cdn.iubenda.com # Iubenda 静态资源 CDN
 
 # > MailerLite Platform（MailerLite 邮件营销与用户行为触达平台）
 # - 校对时间：2026-03-28
@@ -8169,16 +8184,6 @@ DOMAIN-SUFFIX,license.theoplayer.com # THEOplayer 授权验证服务域名
 # - 校对时间：2026-03-28
 
 DOMAIN-SUFFIX,securitylab.amnesty.org # Amnesty Tech Security Lab 官方技术研究站点
-
-# > Civic Cookie Control Service（Civic Cookie Control 隐私合规与 Cookie 管理服务）
-# - 校对时间：2026-03-28
-
-DOMAIN-SUFFIX,cc.cdn.civiccomputing.com # Civic Cookie Control 官方 CDN
-
-# > CookiePro（Cookie 同意管理）相关域名
-# - 更新时间：2026-12-02
-
-DOMAIN-SUFFIX,cookiepro.com # OneTrust Cookie 同意与隐私合规管理服务域名
 
 # > Infogram Platform（Infogram 数据可视化与信息图嵌入平台）
 # - 校对时间：2026-03-28
