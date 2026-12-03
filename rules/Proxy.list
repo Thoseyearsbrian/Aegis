@@ -4,8 +4,8 @@
 # - 特征：覆盖需依赖代理访问的高频主流服务域名
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-02
-# - 校对时间：2026-12-02
+# - 更新时间：2026-12-03
+# - 校对时间：2026-12-03
 
 # > Massachusetts Institute of Technology（麻省理工学院）
 # - 校对时间：2026-10-08
@@ -11673,9 +11673,10 @@ DOMAIN-SUFFIX,bulgarihotels.com # 宝格丽酒店域名
 DOMAIN-SUFFIX,bulgari.com # 宝格丽官方网站及媒体资讯服务域名
 
 # > Rosewood Hotels & Resorts（瑰丽酒店）相关域名
-# - 更新时间：2026-11-25
+# - 更新时间：2026-12-03
 
 DOMAIN-SUFFIX,rosewoodhotels.com # 瑰丽酒店域名
+DOMAIN-SUFFIX,rosewoodhotelgroup.com # 瑰丽酒店集团官方域名
 
 # > Four Seasons Hotels and Resorts（四季酒店）相关域名
 # - 更新时间：2026-11-25
