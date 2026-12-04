@@ -11678,6 +11678,11 @@ DOMAIN-SUFFIX,tacdn.com # Tripadvisor 静态资源内容分发域名
 DOMAIN-SUFFIX,prnewswire.com # 美通社新闻发布及多媒体资源分发域名
 DOMAIN-SUFFIX,mediaroom.com # 美通社企业新闻发布及媒体资源分发域名
 
+# > Simple Machines Forum（SMF 开源论坛软件）相关域名
+# - 更新时间：2026-12-04
+
+DOMAIN-SUFFIX,simplemachines.org # Simple Machines Forum 开源论坛软件官方域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
