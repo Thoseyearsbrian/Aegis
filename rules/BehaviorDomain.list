@@ -1154,3 +1154,8 @@ DOMAIN-SUFFIX,events.launchdarkly.com # LaunchDarkly 行为分析与遥测域名
 
 DOMAIN-SUFFIX,analytics-api-s.cloudinary.com # Cloudinary 视频播放器行为分析与遥测域名
 DOMAIN-SUFFIX,video-analytics-api.cloudinary.com # Cloudinary 视频观看行为分析与遥测域名
+
+# > Algolia（搜索与数据分析服务平台）相关域名
+# - 更新时间：2026-12-04
+
+DOMAIN-SUFFIX,analytics.de.algolia.com # Algolia 欧洲区搜索行为分析与统计接口域名
