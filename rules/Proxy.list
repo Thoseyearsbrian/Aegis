@@ -11690,6 +11690,11 @@ DOMAIN-SUFFIX,simplemachines.org # Simple Machines Forum 开源论坛软件官�
 DOMAIN-SUFFIX,bigcontent.io # Amplience 数字内容与媒体资源分发域名
 DOMAIN-SUFFIX,amplience.net # Amplience 内容管理与静态资源分发域名
 
+# > epresspack（数字新闻发布与媒体公关平台）相关域名
+# - 更新时间：2026-12-04
+
+DOMAIN-SUFFIX,epresspack.eu # epresspack 新闻发布平台静态资源分发域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
