@@ -4,8 +4,8 @@
 # - 特征：涵盖加密资产交易所、钱包服务、行情平台与链上工具
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-02
-# - 校对时间：2026-12-02
+# - 更新时间：2026-12-04
+# - 校对时间：2026-12-04
 
 # > Binance Exchange Platform（Binance 加密资产交易平台）
 # - 校对时间：2026-06-14
@@ -1512,3 +1512,8 @@ DOMAIN-SUFFIX,opensea.io # OpenSea NFT 数字资产与区块链交易服务域�
 # - 更新时间：2026-12-02
 
 DOMAIN-SUFFIX,pokepay.cc # PokePay 加密资产支付与多币种金融服务域名
+
+# > Bitcointalk（比特币论坛）相关域名
+# - 更新时间：2026-12-04
+
+DOMAIN-SUFFIX,bitcointalk.org # Bitcointalk 比特币及加密货币技术交流论坛域名
