@@ -5,7 +5,7 @@
 # - 说明：YouTube 域名已迁移至 Google.list 统一管理
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-11-27
+# - 更新时间：2026-12-04
 
 # > TikTok / ByteDance Platform Infrastructure（TikTok 与字节跳动平台通信基础设施）
 
@@ -281,3 +281,8 @@ DOMAIN-SUFFIX,extend.vimeocdn.com # Vimeo 官方视频内容分发 CDN，用于�
 # - 更新时间：2026-11-27
 
 DOMAIN-SUFFIX,rednote.com # 小红书国际版官方服务域名
+
+# > Dailymotion（法国视频分享平台）相关域名
+# - 更新时间：2026-12-04
+
+DOMAIN-SUFFIX,dmcdn.net # Dailymotion 视频及媒体资源分发域名
