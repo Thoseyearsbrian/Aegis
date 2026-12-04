@@ -6342,8 +6342,8 @@ DOMAIN-SUFFIX,showrunner.xyz # Showrunner 官方主域名
 DOMAIN-SUFFIX,suricata.io # Suricata 官方网站
 DOMAIN-SUFFIX,openinfosecfoundation.org # Open Information Security Foundation 官方网站
 
-# > Wix Static Asset Service（Wix 静态资源与媒体内容分发域名）
-# - 校对时间：2026-03-28
+# > Wix（网站托管、静态资源与媒体内容分发服务）相关域名
+# - 校对时间：2026-12-04
 
 DOMAIN-SUFFIX,video.wixstatic.com # Wix 平台视频内容分发域名
 DOMAIN-SUFFIX,static.wixstatic.com # Wix 静态资源 CDN 域名
@@ -6353,6 +6353,7 @@ DOMAIN-SUFFIX,static.parastorage.com # Wix / Parastorage 通用静态资源与�
 DOMAIN-SUFFIX,staticorigin.wixstatic.com # Wix 平台静态资源 CDN 域名
 DOMAIN-SUFFIX,pages.parastorage.com # Wix 页面生成与托管资源域名
 DOMAIN-SUFFIX,siteassets.parastorage.com # Wix 网站组件资源域名
+DOMAIN-SUFFIX,wix-host.com # Wix 网站托管与嵌入式脚本分发域名
 
 # > OpenAI Static Assets（OpenAI 静态资源）
 # - 校对时间：2026-03-28
