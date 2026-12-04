@@ -3943,7 +3943,7 @@ DOMAIN-SUFFIX,accounts.zoho.uk # 区域账户域名
 DOMAIN-SUFFIX,zohopublic.com # Zoho SalesIQ 公共资源与客服聊天组件服务域名
 
 # > Oracle Platform Services（Oracle 平台服务）
-# - 校对时间：2026-03-28
+# - 校对时间：2026-12-04
 
 DOMAIN-SUFFIX,shop.oracle.com # 商店服务域名
 DOMAIN-SUFFIX,shop.oraclecloud.com # 云商店域名
@@ -3970,6 +3970,7 @@ DOMAIN-SUFFIX,addthis.com # 平台域名
 DOMAIN-SUFFIX,addthis.com.edgekey.net # CDN 节点域名
 DOMAIN-SUFFIX,addthiscdn.com # 静态资源域名
 DOMAIN-SUFFIX,addthisedge.com # 边缘服务域名
+DOMAIN-SUFFIX,rightnowtech.com # 甲骨文云客户服务与在线客服通信域名
 
 # > Choose A License Service（Choose A License 开源协议服务）
 # - 校对时间：2026-03-28
