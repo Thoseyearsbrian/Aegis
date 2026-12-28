@@ -5,8 +5,8 @@
 # - 注意：广告识别相关域名已独立归类至 AdDomain.list，未包含在本规则中
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-11-27
-# - 校对时间：2026-11-27
+# - 更新时间：2026-12-28
+# - 校对时间：2026-12-28
 
 # > Google Regional Search Entrypoints（Google 各地区本地化搜索入口）
 # - 校对时间：2026-05-09
@@ -140,11 +140,12 @@ DOMAIN-SUFFIX,clients2.googleusercontent.com # Google 客户端资源与内容�
 DOMAIN-SUFFIX,chromeenterprise.google # Google Chrome 企业浏览器管理、安全策略与企业服务域名
 
 # > Android & Google Play（Android 与应用分发）
-# - 校对时间：2026-05-10
+# - 校对时间：2026-12-28
 
 DOMAIN-SUFFIX,android.com # Android 官方站点
 DOMAIN-SUFFIX,googleplay.com # Google Play 官网
 DOMAIN-SUFFIX,play.google.com # Google Play 应用服务
+DOMAIN-SUFFIX,play.google # Google Play 官方品牌与应用分发服务域名
 DOMAIN-SUFFIX,android.clients.google.com # Android 客户端服务域名
 DOMAIN-SUFFIX,update.googleapis.com # Android 与 Google 客户端更新接口
 DOMAIN-SUFFIX,play-lh.googleusercontent.com # Google Play 应用资源 CDN
