@@ -11701,6 +11701,11 @@ DOMAIN-SUFFIX,epresspack.eu # epresspack 新闻发布平台静态资源分发域
 
 DOMAIN-SUFFIX,thegiftcardshop.com # The Gift Card Shop 礼品卡购买与销售服务域名
 
+# > InComm Payments（InComm 支付与礼品卡服务平台）
+# - 更新时间：2026-12-28
+
+DOMAIN-SUFFIX,incomm.com # InComm Payments 支付处理、预付卡与礼品卡服务域名
+
 # > Aman（安缦酒店）相关域名
 # - 校对时间：2026-11-27
 
