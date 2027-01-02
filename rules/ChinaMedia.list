@@ -449,6 +449,7 @@ IP-CIDR,114.237.67.61/32 # 抖音视频点播 CDN 节点（v11-coldf.douyinvod.c
 IP-CIDR,115.150.31.124/32 # 抖音图片资源 CDN 节点（p11-sign.douyinpic.com）
 IP-CIDR,115.231.27.188/32 # 抖音视频点播 CDN 节点（v5-se-qn-daily-cm-wha.douyinvod.com）
 IP-CIDR,115.231.27.189/32 # 抖音视频点播 CDN 节点（v5-daily-a.douyinvod.com）
+IP-CIDR,115.231.82.108/32 # 抖音签名静态资源分发服务节点 IP（sf26-sign.douyinstatic.com）
 IP-CIDR,115.231.184.20/32 # 抖音搜索前端资源节点（lf-douyin-search-fe.bytetos.com）
 IP-CIDR,115.238.155.207/32 # 抖音图片资源 CDN 节点（p95-bj-sign.douyinpic.com）
 IP-CIDR,115.238.171.190/32 # 抖音图片资源 CDN 节点（p11-sign.douyinpic.com）
