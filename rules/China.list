@@ -1011,7 +1011,7 @@ DOMAIN-SUFFIX,alog.umeng.com # 高德日志上报接口域名
 DOMAIN-SUFFIX,log.amap.com # 高德日志服务域名
 
 # > Baidu（百度）相关域名
-# - 校对时间：2026-11-07
+# - 校对时间：2027-01-02
 
 DOMAIN-SUFFIX,baidu.com # 百度主域名
 DOMAIN-SUFFIX,baidustatic.com # 百度静态资源服务域名
@@ -1041,6 +1041,7 @@ DOMAIN-SUFFIX,m.baeapps.com # 百度应用引擎服务域名
 DOMAIN-SUFFIX,zhida.baidu.com # 百度知道服务域名
 DOMAIN-SUFFIX,bdimg.com # 百度静态资源服务域名
 DOMAIN-SUFFIX,mipcdn.com # 百度 MIP 移动网页加速服务域名
+DOMAIN-SUFFIX,jomodns.com # 百度智能云 DNS 调度相关域名
 
 # > 16map（第三方地图嵌入与位置服务平台）
 # - 校对时间：2026-03-24
