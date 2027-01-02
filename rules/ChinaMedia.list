@@ -4,11 +4,11 @@
 # - 特征：涵盖常用大陆视频、音乐、电台平台域名
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-02
-# - 校对时间：2026-12-02
+# - 更新时间：2027-01-02
+# - 校对时间：2027-01-02
 
 # > Douyin / ByteDance Platform（抖音 / 字节跳动平台相关域名）
-# - 校对时间：2026-12-02
+# - 校对时间：2027-01-02
 
 DOMAIN-SUFFIX,douyin.com # 抖音官方主域名
 DOMAIN-SUFFIX,iesdouyin.com # 抖音核心业务域名
@@ -549,8 +549,8 @@ IP-CIDR,121.228.130.184/32 # 抖音视频播放服务节点 IP（api-play-hj.ame
 IP-CIDR,121.228.130.185/32 # 抖音视频播放服务节点 IP（api-play-hj.amemv.com）
 IP-CIDR,121.228.130.186/32 # 抖音视频播放服务节点 IP（api-play-hj.amemv.com）
 IP-CIDR,121.228.130.187/32 # 抖音视频播放服务节点 IP（api-play-hj.amemv.com）
-IP-CIDR,121.228.190.68/32 # 抖音视频 CDN 节点（v5-jx-daily-x.douyinvod.com）
-IP-CIDR,121.228.190.69/32 # 抖音视频 CDN 节点（v5-jx-daily-x.douyinvod.com）
+IP-CIDR,121.228.190.68/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
+IP-CIDR,121.228.190.69/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,121.233.192.41/32 # 抖音视频点播 CDN 节点（v5-se-bd-traffic-x.douyinvod.com）
 IP-CIDR,121.233.192.42/32 # 抖音直播流媒体分发节点（FLV 直连）
 IP-CIDR,122.225.209.49/32 # 抖音视频播放服务节点 IP（api-play-hj.amemv.com）
@@ -846,6 +846,7 @@ IP-CIDR,219.83.170.96/32 # 抖音平台聚合通信节点（aggr5-normal-s19.ame
 IP-CIDR,220.160.34.184/32 # 抖音视频点播分发服务节点 IP（v95-aw-cold.douyinvod.com）
 IP-CIDR,220.160.45.15/32 # 抖音直播图片资源节点（p3-webcast-sign.douyinpic.com）
 IP-CIDR,220.179.236.38/32 # 抖音视频点播 CDN 节点（v95-hzyy-thr-daily-colda.douyinvod.com）
+IP-CIDR,221.204.37.26/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,221.204.37.30/32 # 抖音音乐资源分发服务节点 IP（v5-jx-daily-music.douyinstatic.com）
 IP-CIDR,221.228.74.111/32 # 字节跳动图片资源服务节点（p3-piu.byteimg.com）
 IP-CIDR,221.228.74.112/32 # 字节跳动字体资源服务节点（lf3-font-sign.bytehwm.com）
