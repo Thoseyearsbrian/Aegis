@@ -460,7 +460,6 @@ DOMAIN-SUFFIX,datametrics.alipay.com # 支付宝指标统计接口域名
 DOMAIN-SUFFIX,dl.django.t.alipayobjects.com # 支付宝组件下载域名
 DOMAIN-SUFFIX,gw.alipayobjects.com # 支付宝前端资源网关域名
 DOMAIN-SUFFIX,ac.alipay.com # 支付宝账户服务接口域名
-DOMAIN-SUFFIX,clientlog.alipay.com # 支付宝客户端日志上报接口域名
 DOMAIN-SUFFIX,securitysdk.alipay.com # 支付宝安全组件服务域名
 DOMAIN-SUFFIX,mdn.alipayobjects.com # 支付宝多媒体与静态资源域名
 DOMAIN-SUFFIX,ashort.alipay.com.cn # 支付宝短链服务域名
@@ -469,6 +468,8 @@ DOMAIN-SUFFIX,amdc-thirdparty.alipay.com # 支付宝第三方接入辅助接口�
 DOMAIN-SUFFIX,render.alipay.com # 支付宝页面渲染服务
 DOMAIN-SUFFIX,alibabachengdun.com # 阿里巴巴集团风控服务域名
 DOMAIN-SUFFIX,alibabachengdun.net # 阿里巴巴集团风控服务域名
+DOMAIN-SUFFIX,loggw-ex.alipay.com # 支付宝日志上报网关域名
+DOMAIN-SUFFIX,clientlog.alipay.com # 支付宝客户端日志上报接口域名
 IP-CIDR,49.79.229.64/32 # AliPay 静态资源服务节点（mdn.alipayobjects.com）
 IP-CIDR,49.79.229.65/32 # AliPay 静态资源服务节点（mdn.alipayobjects.com）
 IP-CIDR,58.215.50.237/32 # AliPay render 服务节点（render.alipay.com）
