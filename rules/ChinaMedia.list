@@ -1510,3 +1510,8 @@ DOMAIN-SUFFIX,rmny.tech # RMNY 融媒体内容管理服务主域名
 # - 更新时间：2026-11-07
 
 DOMAIN-SUFFIX,cuepa.cn # 中国高校校报电子报刊与新闻图片资源服务域名
+
+# > Migu（咪咕）数字内容平台相关域名
+# - 新增时间：2027-01-02
+
+DOMAIN-SUFFIX,migu.cn # 咪咕数字内容平台主域名
