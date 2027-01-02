@@ -1133,13 +1133,12 @@ DOMAIN-SUFFIX,upos-sz-mirrorcos.bilivideo.com # Bilibili 视频分发镜像节�
 DOMAIN-SUFFIX,upos-sz-staticcos.bilivideo.com # Bilibili 静态资源服务节点域名
 DOMAIN-SUFFIX,upos-sz-estgoss.bilivideo.com # Bilibili UPOS 对象存储节点域名
 DOMAIN-SUFFIX,grpc.biliapi.net # Bilibili 通用服务接口域名
-DOMAIN-SUFFIX,app.biliapi.net # Bilibili 应用服务接口域名
-DOMAIN-SUFFIX,biligame.com # Bilibili 游戏服务域名
 DOMAIN-SUFFIX,passport.biligame.com # Bilibili 游戏登录与认证服务域名
 DOMAIN-SUFFIX,chat.bilibili.com # Bilibili 实时聊天服务域名
 DOMAIN-SUFFIX,mountaintoys.cn # Bilibili 视频分发服务域名
 DOMAIN-SUFFIX,passport.bilibili.cn # Bilibili 官方账户登录与身份认证服务域名
 DOMAIN-SUFFIX,solseed.cn # 哔哩哔哩内容分发与边缘加速服务域名
+DOMAIN-SUFFIX,biliapi.net # Bilibili API 服务主域名
 IP-CIDR,43.175.16.84/32 # Bilibili 静态资源分发节点（i1.bilistatic.cn）
 IP-CIDR,43.132.85.192/32 # Bilibili 静态资源分发节点（i1.bilistatic.cn）
 IP-CIDR,59.63.201.72/32 # Bilibili HDSLB 图片静态资源 CDN 节点（i1.hdslb.com）
@@ -1192,7 +1191,6 @@ IP-CIDR,223.244.186.111/32 # Bilibili 视频分发服务节点（upos-sz-302ppio
 
 DOMAIN-SUFFIX,dataflow.biliapi.com # Bilibili 数据流接口域名
 DOMAIN-SUFFIX,data.bilibili.com # Bilibili 数据服务接口域名
-DOMAIN-SUFFIX,ali-web-player-tracker.biliapi.net # Bilibili 网页播放器接口域名
 DOMAIN-SUFFIX,cm.bilibili.com # Bilibili 客户端统计接口域名
 DOMAIN-SUFFIX,impression.biligame.com # Bilibili 游戏曝光统计接口域名
 DOMAIN-SUFFIX,line3-log.biligame.net # Bilibili 游戏日志接口域名
