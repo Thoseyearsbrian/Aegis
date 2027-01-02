@@ -1113,7 +1113,7 @@ IP-CIDR,119.45.249.168/32 # 小红书搜索服务节点（search.xiaohongshu.com
 IP-CIDR,180.112.45.148/32 # 小红书视频资源服务节点（sns-video-hs.xhscdn.com）
 
 # > Bilibili（哔哩哔哩）相关域名
-# - 校对时间：2026-12-02
+# - 校对时间：2027-01-02
 
 DOMAIN-SUFFIX,bilibili.com # Bilibili 主站域名
 DOMAIN-SUFFIX,hdslb.com # Bilibili 静态资源域名
@@ -1139,6 +1139,7 @@ DOMAIN-SUFFIX,passport.biligame.com # Bilibili 游戏登录与认证服务域名
 DOMAIN-SUFFIX,chat.bilibili.com # Bilibili 实时聊天服务域名
 DOMAIN-SUFFIX,mountaintoys.cn # Bilibili 视频分发服务域名
 DOMAIN-SUFFIX,passport.bilibili.cn # Bilibili 官方账户登录与身份认证服务域名
+DOMAIN-SUFFIX,solseed.cn # 哔哩哔哩内容分发与边缘加速服务域名
 IP-CIDR,43.175.16.84/32 # Bilibili 静态资源分发节点（i1.bilistatic.cn）
 IP-CIDR,43.132.85.192/32 # Bilibili 静态资源分发节点（i1.bilistatic.cn）
 IP-CIDR,59.63.201.72/32 # Bilibili HDSLB 图片静态资源 CDN 节点（i1.hdslb.com）
