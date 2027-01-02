@@ -5,8 +5,8 @@
 # - 说明：本规则集收录国际主流生成式 AI 平台相关域名；中国大陆 AI 服务域名统一归入 China 规则集维护
 # - 用途：本规则集用于防御性安全研究，禁止用于任何非法用途
 # - 维护：https://github.com/Thoseyearsbrian/Aegis
-# - 更新时间：2026-12-28
-# - 校对时间：2026-12-28
+# - 更新时间：2027-01-02
+# - 校对时间：2027-01-02
 
 # > OpenAI Platform Infrastructure（OpenAI 平台基础设施域名）
 # - 校对时间：2026-10-16
@@ -786,3 +786,8 @@ DOMAIN-SUFFIX,ivastudio.ai # Verint 人工智能虚拟助手与智能客服服�
 # - 更新时间：2026-12-28
 
 DOMAIN-SUFFIX,justone.ai # JustOne AI 人工智能服务域名
+
+# > OpenVox（本地 AI 语音合成与转录平台）相关域名
+# - 新增时间：2027-01-02
+
+DOMAIN-SUFFIX,openvoxai.com # OpenVox AI 语音合成、声音克隆与语音转录平台官网主域名
