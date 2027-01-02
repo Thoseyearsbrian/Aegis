@@ -3743,9 +3743,10 @@ DOMAIN-SUFFIX,zhetao.com # 哲涛科技企业管理软件、SaaS 平台与网络
 DOMAIN-SUFFIX,91job.org.cn # 江苏省大学生智慧就业、校园招聘与高校就业服务平台域名
 
 # > China Telecom Cloud（天翼云）相关域名
-# - 更新时间：2026-11-22
+# - 更新时间：2027-01-02
 
 DOMAIN-SUFFIX,ctyunapi.cn # 天翼云云服务 API 与对象存储（OOS）访问域名
+DOMAIN-SUFFIX,ctcdn.com.cn # 天翼云 CDN 内容分发服务域名
 
 # > Admissions Q&A System（招生智能问答系统）相关域名
 # - 更新时间：2026-11-22
