@@ -522,6 +522,7 @@ IP-CIDR,202.102.11.150/32 # AliPay render 服务节点（render.alipay.com）
 IP-CIDR,203.209.230.34/32 # AliPay 数据网关服务节点（mgw.alipay.com）
 IP-CIDR,203.209.230.36/32 # AliPay 短链服务节点（ashort.alipay.com.cn）
 IP-CIDR,203.209.230.39/32 # 支付宝移动网络调度服务节点 IP（amdc.alipay.com）
+IP-CIDR,203.209.243.114/32 # 支付宝移动网络调度服务节点 IP（amdc-thirdparty.alipay.com）
 IP-CIDR,203.209.243.128/32 # 支付宝 QUIC 通信服务节点 IP（aquic.alipay.com）
 IP-CIDR,203.209.250.41/32 # 支付宝移动网络调度服务节点 IP（amdc-thirdparty.alipay.com）
 IP-CIDR,203.209.255.221/32 # AliPay 短链服务节点（ashort.alipay.com.cn）
