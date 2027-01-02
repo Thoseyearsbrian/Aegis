@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,dlied1.qq.com # 腾讯游戏下载服务域名
 DOMAIN-SUFFIX,dlied2.qq.com # 腾讯游戏下载服务域名
 DOMAIN-SUFFIX,egame.qq.com # 腾讯游戏服务域名
 DOMAIN-SUFFIX,gcloudgbs.com # 腾讯游戏资源下载与分发服务域名
+DOMAIN-SUFFIX,receiver.tdm.qq.com # 腾讯游戏数据上报与接收服务域名
 
 # > Honor of Kings Services（王者荣耀游戏服务）
 # - 校对时间：2027-01-02
