@@ -3872,6 +3872,11 @@ DOMAIN-SUFFIX,tripadvisor.cn # 猫途鹰中国站主域名
 
 DOMAIN-SUFFIX,geetest.com # 极验行为验证与业务风控服务主域名
 
+# > Kingsoft Cloud（金山云）相关域名
+# - 新增时间：2027-01-02
+
+DOMAIN-SUFFIX,ksyungslb.com # 金山云 CDN 全局负载均衡与调度服务域名
+
 # > Third-Party Blogs（第三方博客）
 # - 校对时间：2026-07-09
 
