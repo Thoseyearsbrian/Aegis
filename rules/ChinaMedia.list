@@ -851,6 +851,7 @@ IP-CIDR,221.204.37.19/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily
 IP-CIDR,221.204.37.20/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,221.204.37.21/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,221.204.37.22/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
+IP-CIDR,221.204.37.24/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,221.204.37.25/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,221.204.37.26/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
 IP-CIDR,221.204.37.27/32 # 抖音视频点播分发服务节点 IP（v5-jx-daily-x.douyinvod.com）
