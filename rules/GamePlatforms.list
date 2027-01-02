@@ -30,7 +30,7 @@ DOMAIN-SUFFIX,down.ajy.tcdnos.com # 王者荣耀更新分发域名
 DOMAIN-SUFFIX,anticheatexpert.com # 腾讯反作弊服务域名
 DOMAIN-SUFFIX,cschannel.anticheatexpert.com # 腾讯反作弊通信域名
 DOMAIN-SUFFIX,nj.cschannel.anticheatexpert.com # 腾讯反作弊通信节点
-IP-CIDR,182.254.116.117/32 # 腾讯云游戏服务节点
+IP-CIDR,182.254.116.117/32 # 腾讯 HTTPDNS 域名解析服务节点
 
 # > Game for Peace Services（和平精英游戏服务）
 # - 校对时间：2026-03-30
